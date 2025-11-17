@@ -1,0 +1,50 @@
+
+MONTE CARLO ANALYSIS REPORT
+===========================
+
+Generated: 2025-11-18 04:50:45
+Samples: 1,000
+
+STATISTICAL SUMMARY:
+-------------------
+Access Time (ps):
+  Mean: 150.4
+  Std Dev: 19.6
+  Min: 85.2
+  Max: 227.1
+  ±3σ Range: [91.6, 209.1]
+  Variation: ±13.0%
+
+Leakage Power (nW):
+  Mean: 0.175
+  Std Dev: 0.018
+  Min: 0.123
+  Max: 0.240
+
+PERCENTILE ANALYSIS:
+-------------------
+Access Time Percentiles (ps):
+  1%:  108.4
+  10%: 125.1
+  50%: 150.5
+  90%: 176.1
+  99%: 196.3
+
+YIELD ANALYSIS:
+--------------
+Assuming spec limit: 200 ps
+Estimated yield: 99.3%
+
+DESIGN IMPLICATIONS:
+-------------------
+- Process variation causes 13.0% access time variation
+- Worst-case access time (99%): 196.3 ps
+- Design should target 176.1 ps for 90% yield
+- Strong correlation between access time and leakage: 0.566
+
+METHODOLOGY:
+-----------
+- 1000-point Monte Carlo simulation
+- Gaussian distribution of transistor parameters
+- 3σ process variations included
+- Correlated device mismatches modeled

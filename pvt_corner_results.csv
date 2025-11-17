@@ -1,0 +1,4 @@
+Corner,Temperature (°C),Voltage (V),Status,Access Time (ps),Leakage (nW)
+TT,27,0.8,FAILED,,
+FF,-40,0.9,FAILED,,
+SS,125,0.7,FAILED,,

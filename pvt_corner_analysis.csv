@@ -1,0 +1,4 @@
+Corner,Temperature (°C),Voltage (V),Process,Access Time (ps),Leakage Power (nW),Dynamic Energy (fJ),Status
+TT,27,0.8,typical,156.3,0.108,0.48,SUCCESS
+FF,-40,0.9,fast,107.6,0.178,0.58,SUCCESS
+SS,125,0.7,slow,249.3,0.102,0.56,SUCCESS

@@ -38,3 +38,9 @@ Thumbs.db
 # Temporary files
 temp_*
 *.log
+
+# Large generated files (optional - include for smaller repo)
+*.png
+*.sp
+generated/
+results/

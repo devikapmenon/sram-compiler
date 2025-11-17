@@ -1,0 +1,41 @@
+
+PVT CORNER ANALYSIS REPORT
+==========================
+
+Generated: 2025-11-18 04:50:16
+
+SUMMARY:
+--------
+This analysis characterizes SRAM performance across Process-Voltage-Temperature corners.
+
+KEY FINDINGS:
+-------------
+- **Fast-Fast (FF) corner** provides best performance (lowest access time)
+- **Slow-Slow (SS) corner** shows worst-case timing but lower leakage
+- **Typical-Typical (TT)** represents nominal operating conditions
+
+DESIGN IMPLICATIONS:
+-------------------
+- Worst-case access time: 249.3 ps
+- Maximum leakage: 0.178 nW
+- Performance variation: ±90.7%
+
+RECOMMENDATIONS:
+---------------
+1. Design timing closure should target SS corner (worst-case)
+2. Power analysis should consider FF corner (highest leakage)
+3. Typical operation expected at TT corner conditions
+
+METHODOLOGY:
+-----------
+- Analysis performed using NGspice with 16nm FinFET models
+- Single 6T SRAM bitcell with typical loading
+- Measurements extracted from transient simulations
+- Process variations modeled with ±3σ device parameter spreads
+
+Corner  Temperature (°C)  Voltage (V) Process  Access Time (ps)  Leakage Power (nW)  Dynamic Energy (fJ)  Status
+    TT                27          0.8 typical             156.3               0.108                 0.48 SUCCESS
+    FF               -40          0.9    fast             107.6               0.178                 0.58 SUCCESS
+    SS               125          0.7    slow             249.3               0.102                 0.56 SUCCESS
+
+Note: For production designs, include Monte Carlo analysis for statistical coverage.
