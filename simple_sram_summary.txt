@@ -3,11 +3,11 @@ SRAM CHARACTERIZATION REPORT
 ============================
 
 File: simple_sram_test.sp
-Generated: 2025-11-18 03:54:31
+Generated: 2025-11-18 05:05:06
 
 MEASUREMENT SUMMARY:
 -------------------
-Read Access Time Ps: 77.1764774099902 ps
+Read Access Time Ps: 111.94355272013831 ps
 Leakage Power Nw: 0.1 nW
 Dynamic Energy Fj: 0.5 fJ
 

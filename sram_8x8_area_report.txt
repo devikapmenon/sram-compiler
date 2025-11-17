@@ -22,7 +22,7 @@ Area Efficiency: 0.500 µm²/bit
 
 Generation Info:
 ----------------
-Generated: 2025-11-18 03:54:07
+Generated: 2025-11-18 05:05:01
 Output File: sram_8x8_area.sp
 
 Architecture Details:
