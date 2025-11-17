@@ -1,0 +1,11 @@
+{
+  "rows": 32,
+  "columns": 32,
+  "total_bits": 1024,
+  "total_transistors": 6144,
+  "estimated_area_um2": 512.0,
+  "estimated_leakage_nW": 102.4,
+  "estimated_dynamic_fJ": 512.0,
+  "wordline_driver_strength": 2,
+  "timestamp": "2025-11-18 02:50:34"
+}

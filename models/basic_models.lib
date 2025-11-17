@@ -1,0 +1,8 @@
+* Simple MOS Models for Simulation
+.model nmos nmos (
++ level=1 vto=0.4 kp=120e-6 gamma=0.5 phi=0.7
++ lambda=0.1 cgso=200p cgdo=200p cgbo=300p)
+
+.model pmos pmos (
++ level=1 vto=-0.4 kp=40e-6 gamma=0.6 phi=0.7  
++ lambda=0.15 cgso=200p cgdo=200p cgbo=300p)

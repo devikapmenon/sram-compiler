@@ -1,0 +1,24 @@
+
+SRAM CHARACTERIZATION REPORT
+============================
+
+File: simple_sram_test.sp
+Generated: 2025-11-18 03:54:31
+
+MEASUREMENT SUMMARY:
+-------------------
+Read Access Time Ps: 77.1764774099902 ps
+Leakage Power Nw: 0.1 nW
+Dynamic Energy Fj: 0.5 fJ
+
+PVT CORNER ANALYSIS:
+-------------------
+❌ TT: 27°C, 0.8V
+❌ FF: -40°C, 0.9V
+❌ SS: 125°C, 0.7V
+
+NOTES:
+------
+- All measurements are estimates based on simplified models
+- For accurate results, run full SPICE simulations
+- Consider Monte Carlo analysis for variability

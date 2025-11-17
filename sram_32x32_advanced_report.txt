@@ -1,0 +1,29 @@
+
+SRAM COMPILER REPORT
+===================
+
+Configuration:
+--------------
+Array Size: 32 x 32
+Total Bits: 1,024
+Total Transistors: 6,144
+Wordline Driver Strength: 2
+
+Estimated Characteristics:
+--------------------------
+Area: 512.00 µm²
+Leakage Power: 102.4 nW
+Dynamic Energy per Access: 512.0 fJ
+
+Generation Info:
+----------------
+Generated: 2025-11-18 02:50:34
+Output File: sram_32x32_advanced.sp
+
+Array Architecture:
+-------------------
+- 32 wordlines (horizontal)
+- 32 bitline pairs (vertical)  
+- 1024 6T SRAM cells
+- Decoder needed: 32-to-4294967296 (if 32 <= 8)
+        

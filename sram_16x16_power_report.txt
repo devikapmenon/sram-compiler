@@ -1,0 +1,42 @@
+
+SRAM COMPILER ADVANCED REPORT
+=============================
+
+Configuration:
+--------------
+Array Size: 16 x 16
+Total Bits: 256
+Total Transistors: 1,536
+Wordline Driver Strength: 2
+
+Performance Estimates:
+----------------------
+Access Time: 150 ps
+Leakage Power: 25.6 nW
+Dynamic Energy per Access: 128.0 fJ
+
+Physical Characteristics:
+-------------------------
+Estimated Area: 128.00 µm²
+Area Efficiency: 0.500 µm²/bit
+
+Generation Info:
+----------------
+Generated: 2025-11-18 03:47:12
+Output File: sram_16x16_power.sp
+
+Architecture Details:
+---------------------
+- 16 wordlines (horizontal access)
+- 16 bitline pairs (vertical data)  
+- 256 6T SRAM cells
+- Row decoder: 16-to-65536
+- Column mux: 16:1
+- Sense amplifiers: 16
+
+Design Considerations:
+----------------------
+- Cell ratio: ~1.5 (pull-down vs access)
+- Pull-up ratio: ~1.0 (PMOS vs NMOS)
+- Wordline delay: ~45 ps
+- Bitline discharge: ~105 ps

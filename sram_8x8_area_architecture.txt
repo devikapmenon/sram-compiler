@@ -1,0 +1,24 @@
+
+SRAM ARCHITECTURE: 8 x 8
+========================================
+
+Wordline Drivers (8 rows)
+┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ...
+
+┌────────────────────────────────────────┐
+│           SRAM CORE ARRAY              │
+│                                        │
+│  ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ...  │
+│  ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ...  │
+│                 ...                    │
+│  (Total: 8 × 8 = 64 cells) │
+└────────────────────────────────────────┘
+
+Bitline Sense Amps (8 columns)
+┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ...
+
+Control Logic:
+├─ Row Decoder: 8-to-256
+├─ Column Mux: 8:1
+└─ Timing Control
+

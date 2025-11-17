@@ -1,0 +1,42 @@
+
+SRAM COMPILER ADVANCED REPORT
+=============================
+
+Configuration:
+--------------
+Array Size: 8 x 8
+Total Bits: 64
+Total Transistors: 384
+Wordline Driver Strength: 2
+
+Performance Estimates:
+----------------------
+Access Time: 100 ps
+Leakage Power: 6.4 nW
+Dynamic Energy per Access: 32.0 fJ
+
+Physical Characteristics:
+-------------------------
+Estimated Area: 32.00 µm²
+Area Efficiency: 0.500 µm²/bit
+
+Generation Info:
+----------------
+Generated: 2025-11-18 03:54:07
+Output File: sram_8x8_area.sp
+
+Architecture Details:
+---------------------
+- 8 wordlines (horizontal access)
+- 8 bitline pairs (vertical data)  
+- 64 6T SRAM cells
+- Row decoder: 8-to-256
+- Column mux: 8:1
+- Sense amplifiers: 8
+
+Design Considerations:
+----------------------
+- Cell ratio: ~1.5 (pull-down vs access)
+- Pull-up ratio: ~1.0 (PMOS vs NMOS)
+- Wordline delay: ~30 ps
+- Bitline discharge: ~70 ps

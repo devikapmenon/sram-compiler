@@ -1,0 +1,24 @@
+
+SRAM ARCHITECTURE: 16 x 16
+========================================
+
+Wordline Drivers (16 rows)
+┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ...
+
+┌────────────────────────────────────────┐
+│           SRAM CORE ARRAY              │
+│                                        │
+│  ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ...  │
+│  ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ...  │
+│                 ...                    │
+│  (Total: 16 × 16 = 256 cells) │
+└────────────────────────────────────────┘
+
+Bitline Sense Amps (16 columns)
+┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ┆ ...
+
+Control Logic:
+├─ Row Decoder: 16-to-large
+├─ Column Mux: 16:1
+└─ Timing Control
+
